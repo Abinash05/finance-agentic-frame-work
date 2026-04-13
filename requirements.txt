@@ -1,0 +1,7 @@
+# Trading Agent Framework Requirements
+# This framework has minimal dependencies as the heavy lifting is done in C
+
+# Core requirements (none - uses only Python standard library + ctypes)
+
+# Development requirements
+setuptools>=40.0  # For package installation
